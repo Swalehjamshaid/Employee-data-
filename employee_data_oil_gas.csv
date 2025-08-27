@@ -1,0 +1,101 @@
+EmployeeID,FirstName,LastName,Role,Department,ShiftType,AvailabilityStart,AvailabilityEnd,Location,Certifications,ExperienceYears,HourlyRate
+E001,John,Smith,Drilling Engineer,Drilling,Day,06:00,18:00,Offshore Rig A,OSHA,HazMat,5,45.00
+E002,Emma,Johnson,Geologist,Exploration,Night,18:00,06:00,Onshore Site B,API Q1,3,42.50
+E003,Michael,Chen,Maintenance Technician,Maintenance,Day,07:00,19:00,Refinery C,NACE,7,38.75
+E004,Sarah,Williams,Production Operator,Production,Rotating,08:00,20:00,Offshore Rig A,H2S Safety,4,40.25
+E005,David,Brown,Safety Officer,Safety,Day,06:00,18:00,Onshore Site B,OSHA,CSP,6,47.00
+E006,Lisa,Davis,Logistics Coordinator,Logistics,Night,20:00,08:00,Refinery C,TDG,2,35.50
+E007,James,Wilson,Pipefitter,Maintenance,Day,07:00,19:00,Offshore Rig A,NCCER,8,39.00
+E008,Emily,Taylor,Reservoir Engineer,Exploration,Day,08:00,16:00,Onshore Site B,API Q2,5,48.00
+E009,Robert,Martinez,Crane Operator,Logistics,Rotating,06:00,18:00,Offshore Rig A,CIC,4,41.75
+E010,Anna,Lee,Instrumentation Technician,Maintenance,Night,19:00,07:00,Refinery C,ISA,3,37.25
+E011,Thomas,Clark,Field Supervisor,Drilling,Day,05:00,17:00,Offshore Rig A,IADC,10,50.00
+E012,Maria,Garcia,Environmental Specialist,Safety,Day,08:00,16:00,Onshore Site B,EPA,6,46.50
+E013,William,Adams,Welder,Maintenance,Rotating,07:00,19:00,Offshore Rig A,AWS,5,38.00
+E014,Olivia,Nguyen,Production Chemist,Production,Day,09:00,17:00,Refinery C,API Q1,4,43.00
+E015,Daniel,Kim,Rig Manager,Drilling,Night,18:00,06:00,Offshore Rig A,IADC,12,55.00
+E016,Sophia,Patel,Data Analyst,Exploration,Day,08:00,16:00,Onshore Site B,None,3,40.00
+E017,Christopher,Lopez,Mechanic,Maintenance,Day,06:00,18:00,Refinery C,ASE,6,39.50
+E018,Isabella,Hernandez,Safety Inspector,Safety,Night,20:00,08:00,Offshore Rig A,OSHA,5,45.50
+E019,Ethan,Walker,Toolpusher,Drilling,Rotating,06:00,18:00,Offshore Rig A,IADC,9,48.75
+E020,Chloe,Young,Logistics Manager,Logistics,Day,07:00,15:00,Onshore Site B,TDG,7,49.00
+E021,Alexander,Scott,Electrician,Maintenance,Night,19:00,07:00,Refinery C,NECA,4,38.25
+E022,Ava,Green,Geophysicist,Exploration,Day,08:00,16:00,Onshore Site B,SEG,5,47.25
+E023,Joseph,King,Driller,Drilling,Rotating,06:00,18:00,Offshore Rig A,IADC,7,44.00
+E024,Mia,Martinez,Production Supervisor,Production,Day,07:00,19:00,Refinery C,API Q1,6,46.75
+E025,Benjamin,Hill,Pump Operator,Production,Night,18:00,06:00,Offshore Rig A,H2S Safety,3,39.75
+E026,Charlotte,Allen,HR Coordinator,HR,Day,09:00,17:00,Onshore Site B,None,2,36.00
+E027,Samuel,White,Pipeline Inspector,Maintenance,Day,06:00,18:00,Refinery C,NACE,5,42.25
+E028,Harper,Lewis,Petroleum Engineer,Exploration,Day,08:00,16:00,Onshore Site B,API Q2,6,48.50
+E029,Henry,Turner,Roustabout,Drilling,Rotating,07:00,19:00,Offshore Rig A,H2S Safety,2,35.00
+E030,Evelyn,Phillips,Control Room Operator,Production,Night,20:00,08:00,Refinery C,ISA,4,41.50
+E031,Liam,Roberts,Maintenance Supervisor,Maintenance,Day,06:00,18:00,Offshore Rig A,NCCER,8,47.75
+E032,Amelia,Walker,Safety Trainer,Safety,Day,08:00,16:00,Onshore Site B,OSHA,CSP,5,46.00
+E033,Mason,Hall,Geotechnical Engineer,Exploration,Day,09:00,17:00,Onshore Site B,API Q1,4,45.25
+E034,Lily,Young,Crane Supervisor,Logistics,Rotating,06:00,18:00,Offshore Rig A,CIC,6,43.50
+E035,Logan,Mitchell,Instrumentation Engineer,Maintenance,Day,07:00,19:00,Refinery C,ISA,5,44.75
+E036,Grace,Adams,Production Technician,Production,Night,18:00,06:00,Offshore Rig A,H2S Safety,3,39.25
+E037,Oliver,Lee,Drilling Supervisor,Drilling,Day,05:00,17:00,Offshore Rig A,IADC,10,51.00
+E038,Zoey,Clark,Environmental Engineer,Safety,Day,08:00,16:00,Onshore Site B,EPA,5,47.00
+E039,Lucas,Wilson,Pipefitter,Maintenance,Rotating,07:00,19:00,Offshore Rig A,NCCER,6,40.50
+E040,Hannah,Garcia,Reservoir Analyst,Exploration,Day,08:00,16:00,Onshore Site B,API Q2,4,46.25
+E041,Jack,Thomas,Mechanic,Maintenance,Night,19:00,07:00,Refinery C,ASE,5,38.75
+E042,Ella,Martinez,Safety Coordinator,Safety,Day,06:00,18:00,Offshore Rig A,OSHA,4,44.00
+E043,James,Scott,Toolpusher,Drilling,Rotating,06:00,18:00,Offshore Rig A,IADC,8,47.50
+E044,Scarlett,Hill,Logistics Specialist,Logistics,Day,07:00,15:00,Onshore Site B,TDG,3,37.00
+E045,Daniel,Green,Electrician,Maintenance,Night,20:00,08:00,Refinery C,NECA,4,39.00
+E046,Victoria,King,Geologist,Exploration,Day,08:00,16:00,Onshore Site B,SEG,5,46.50
+E047,Matthew,Patel,Driller,Drilling,Rotating,06:00,18:00,Offshore Rig A,IADC,6,43.75
+E048,Abigail,Lopez,Production Manager,Production,Day,07:00,19:00,Refinery C,API Q1,7,48.00
+E049,Andrew,Young,Pump Technician,Production,Night,18:00,06:00,Offshore Rig A,H2S Safety,3,38.50
+E050,Emily,White,HR Specialist,HR,Day,09:00,17:00,Onshore Site B,None,2,36.50
+E051,Jacob,Hernandez,Pipeline Technician,Maintenance,Day,06:00,18:00,Refinery C,NACE,5,41.75
+E052,Sofia,Adams,Petroleum Analyst,Exploration,Day,08:00,16:00,Onshore Site B,API Q2,4,45.50
+E053,Michael,Turner,Roustabout,Drilling,Rotating,07:00,19:00,Offshore Rig A,H2S Safety,2,34.75
+E054,Aria,Phillips,Control Room Technician,Production,Night,20:00,08:00,Refinery C,ISA,3,40.25
+E055,David,Roberts,Maintenance Planner,Maintenance,Day,06:00,18:00,Offshore Rig A,NCCER,7,46.50
+E056,Luna,Walker,Safety Auditor,Safety,Day,08:00,16:00,Onshore Site B,OSHA,CSP,5,45.75
+E057,Elijah,Hall,Geotechnical Analyst,Exploration,Day,09:00,17:00,Onshore Site B,API Q1,3,44.00
+E058,Addison,Young,Crane Technician,Logistics,Rotating,06:00,18:00,Offshore Rig A,CIC,4,42.25
+E059,Levi,Mitchell,Instrumentation Specialist,Maintenance,Day,07:00,19:00,Refinery C,ISA,5,43.50
+E060,Penelope,Adams,Production Operator,Production,Night,18:00,06:00,Offshore Rig A,H2S Safety,3,39.00
+E061,Liam,Clark,Drilling Engineer,Drilling,Day,05:00,17:00,Offshore Rig A,IADC,9,50.50
+E062,Mila,Garcia,Environmental Coordinator,Safety,Day,08:00,16:00,Onshore Site B,EPA,4,46.00
+E063,Owen,Wilson,Pipefitter,Maintenance,Rotating,07:00,19:00,Offshore Rig A,NCCER,6,40.25
+E064,Charlotte,Lee,Reservoir Specialist,Exploration,Day,08:00,16:00,Onshore Site B,API Q2,5,47.00
+E065,Henry,Scott,Mechanic,Maintenance,Night,19:00,07:00,Refinery C,ASE,4,38.50
+E066,Amelia,Hernandez,Safety Inspector,Safety,Day,06:00,18:00,Offshore Rig A,OSHA,5,44.75
+E067,Alexander,Walker,Toolpusher,Drilling,Rotating,06:00,18:00,Offshore Rig A,IADC,8,47.25
+E068,Evelyn,Young,Logistics Coordinator,Logistics,Day,07:00,15:00,Onshore Site B,TDG,3,36.75
+E069,Benjamin,Green,Electrician,Maintenance,Night,20:00,08:00,Refinery C,NECA,4,39.25
+E070,Harper,King,Geophysicist,Exploration,Day,08:00,16:00,Onshore Site B,SEG,5,46.75
+E071,James,Patel,Driller,Drilling,Rotating,06:00,18:00,Offshore Rig A,IADC,6,43.50
+E072,Abigail,Lopez,Production Supervisor,Production,Day,07:00,19:00,Refinery C,API Q1,7,48.25
+E073,William,Young,Pump Operator,Production,Night,18:00,06:00,Offshore Rig A,H2S Safety,3,38.75
+E074,Emily,White,HR Coordinator,HR,Day,09:00,17:00,Onshore Site B,None,2,36.25
+E075,Jacob,Hernandez,Pipeline Inspector,Maintenance,Day,06:00,18:00,Refinery C,NACE,5,42.00
+E076,Sofia,Adams,Petroleum Engineer,Exploration,Day,08:00,16:00,Onshore Site B,API Q2,4,45.75
+E077,Michael,Turner,Roustabout,Drilling,Rotating,07:00,19:00,Offshore Rig A,H2S Safety,2,34.50
+E078,Aria,Phillips,Control Room Operator,Production,Night,20:00,08:00,Refinery C,ISA,3,40.50
+E079,David,Roberts,Maintenance Supervisor,Maintenance,Day,06:00,18:00,Offshore Rig A,NCCER,7,46.75
+E080,Luna,Walker,Safety Trainer,Safety,Day,08:00,16:00,Onshore Site B,OSHA,CSP,5,45.50
+E081,Elijah,Hall,Geotechnical Engineer,Exploration,Day,09:00,17:00,Onshore Site B,API Q1,3,44.25
+E082,Addison,Young,Crane Supervisor,Logistics,Rotating,06:00,18:00,Offshore Rig A,CIC,4,42.50
+E083,Levi,Mitchell,Instrumentation Engineer,Maintenance,Day,07:00,19:00,Refinery C,ISA,5,43.75
+E084,Penelope,Adams,Production Technician,Production,Night,18:00,06:00,Offshore Rig A,H2S Safety,3,39.25
+E085,Liam,Clark,Drilling Supervisor,Drilling,Day,05:00,17:00,Offshore Rig A,IADC,9,50.75
+E086,Mila,Garcia,Environmental Specialist,Safety,Day,08:00,16:00,Onshore Site B,EPA,4,46.25
+E087,Owen,Wilson,Pipefitter,Maintenance,Rotating,07:00,19:00,Offshore Rig A,NCCER,6,40.00
+E088,Charlotte,Lee,Reservoir Analyst,Exploration,Day,08:00,16:00,Onshore Site B,API Q2,5,47.25
+E089,Henry,Scott,Mechanic,Maintenance,Night,19:00,07:00,Refinery C,ASE,4,38.75
+E090,Amelia,Hernandez,Safety Coordinator,Safety,Day,06:00,18:00,Offshore Rig A,OSHA,5,44.50
+E091,Alexander,Walker,Toolpusher,Drilling,Rotating,06:00,18:00,Offshore Rig A,IADC,8,47.00
+E092,Evelyn,Young,Logistics Specialist,Logistics,Day,07:00,15:00,Onshore Site B,TDG,3,36.50
+E093,Benjamin,Green,Electrician,Maintenance,Night,20:00,08:00,Refinery C,NECA,4,39.50
+E094,Harper,King,Geophysicist,Exploration,Day,08:00,16:00,Onshore Site B,SEG,5,46.50
+E095,James,Patel,Driller,Drilling,Rotating,06:00,18:00,Offshore Rig A,IADC,6,43.25
+E096,Abigail,Lopez,Production Manager,Production,Day,07:00,19:00,Refinery C,API Q1,7,48.50
+E097,William,Young,Pump Technician,Production,Night,18:00,06:00,Offshore Rig A,H2S Safety,3,38.25
+E098,Emily,White,HR Specialist,HR,Day,09:00,17:00,Onshore Site B,None,2,36.00
+E099,Jacob,Hernandez,Pipeline Technician,Maintenance,Day,06:00,18:00,Refinery C,NACE,5,41.50
+E100,Sofia,Adams,Petroleum Analyst,Exploration,Day,08:00,16:00,Onshore Site B,API Q2,4,45.25
